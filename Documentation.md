@@ -14,11 +14,14 @@
   <br><a href="https://ibb.co/2Wc2Pr2"><img src="https://i.ibb.co/Fm8vJ1v/157431602171375-pic-hd.jpg" alt="157431602171375-pic-hd" border="0">
 > <br> Task
 
-check the status of the pump battery
-Add new diet and personal training
-Check the PT that you have done today
-check the calories of carbohydrates
-check the GLU curve within 24 hours Observation 1 Most of the task can be done easily. Took a long time on think about the input of an add new diet and personal training. Suggestions: Add more specific details about what should input when add a new diet.
+<br>1.check the status of the pump battery.</br>
+<br>2.Add new diet and personal training.</br>
+<br>Check the PT that you have done today</br>
+<br>check the calories of carbohydrates</br>
+<br>check the GLU curve within 24 hours</br>
+
+Observation 1 Most of the task can be done easily. Took a long time on think about the input of an add new diet and personal training. Suggestions: Add more specific details about what should input when add a new diet.
+
 Observation 2: Didn't understand what the meaning of the cube, time? Suggestions: Add descriptions to GLU, DIET and PT
 
 Observation 3: Had a question about the add new diet, the user said what if she don't know the total calories of her diet? Suggestion: Add a calorie caculator, so that user can clearly know the total calories.
