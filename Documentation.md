@@ -11,7 +11,25 @@
   <br><a href="https://ibb.co/4fHSfdG"><img src="https://i.ibb.co/LP3gP5W/2020-09-15-16-30-35.png" alt="2020-09-15-16-30-35" border="0"></a>
 # 5. Testing and feedback
 > 5.1 Paper
-  <br><a href="https://ibb.co/2Wc2Pr2"><img src="https://i.ibb.co/Fm8vJ1v/157431602171375-pic-hd.jpg" alt="157431602171375-pic-hd" border="0"></a></br>
+  <br><a href="https://ibb.co/2Wc2Pr2"><img src="https://i.ibb.co/Fm8vJ1v/157431602171375-pic-hd.jpg" alt="157431602171375-pic-hd" border="0">
+> <br> Task
+
+check the status of the pump battery
+Add new diet and personal training
+Check the PT that you have done today
+check the calories of carbohydrates
+check the GLU curve within 24 hours Observation 1 Most of the task can be done easily. Took a long time on think about the input of an add new diet and personal training. Suggestions: Add more specific details about what should input when add a new diet.
+Observation 2: Didn't understand what the meaning of the cube, time? Suggestions: Add descriptions to GLU, DIET and PT
+
+Observation 3: Had a question about the add new diet, the user said what if she don't know the total calories of her diet? Suggestion: Add a calorie caculator, so that user can clearly know the total calories.
+
+Observation 4: Most of the task can be done easily. suggestion: The device status list should be re-ranged, grouped by remining day and percentage, don't mix them.
+
+Observation 5: Confuse about the color on the PT page, why there are deep green and light green? Are they represent the same activities? Suggestion: Add more explanation about the color on the PT page.
+
+
+
+</a></br>
 <br>  5.2 xd</br>
 >  <br> Link: https://xd.adobe.com/view/e3521436-0089-4b53-823d-1b8ca2a8eb1b-b601/
 >  5.3 xd 2
