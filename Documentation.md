@@ -16,9 +16,9 @@
 
 <br>1.check the status of the pump battery.</br>
 <br>2.Add new diet and personal training.</br>
-<br>Check the PT that you have done today</br>
-<br>check the calories of carbohydrates</br>
-<br>check the GLU curve within 24 hours</br>
+<br>3.Check the PT that you have done today</br>
+<br>4.check the calories of carbohydrates</br>
+<br>5.check the GLU curve within 24 hours</br>
 
 Observation 1 Most of the task can be done easily. Took a long time on think about the input of an add new diet and personal training. Suggestions: Add more specific details about what should input when add a new diet.
 
