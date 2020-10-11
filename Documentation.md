@@ -10,33 +10,42 @@
 > 4.1 structure and flow
   <br><a href="https://ibb.co/4fHSfdG"><img src="https://i.ibb.co/LP3gP5W/2020-09-15-16-30-35.png" alt="2020-09-15-16-30-35" border="0"></a>
 # 5. Testing and feedback
-> 5.1 Paper
+**5.1 Paper**
   <br><a href="https://ibb.co/2Wc2Pr2"><img src="https://i.ibb.co/Fm8vJ1v/157431602171375-pic-hd.jpg" alt="157431602171375-pic-hd" border="0">
-> <br> Task
 
+<br>**5.2 Paper TESTING:**
+> <br> Task
 <br>1.check the status of the pump battery.</br>
 <br>2.Add new diet and personal training.</br>
 <br>3.Check the PT that you have done today</br>
 <br>4.check the calories of carbohydrates</br>
 <br>5.check the GLU curve within 24 hours</br>
 
-Observation 1 Most of the task can be done easily. Took a long time on think about the input of an add new diet and personal training. Suggestions: Add more specific details about what should input when add a new diet.
+Observation 1 Most of the task can be done easily. Took a long time on think about the input of an additional new diet and personal training. Suggestions: Add more specific details about what should input when adding a new diet.
 
 Observation 2: Didn't understand what the meaning of the cube, time? Suggestions: Add descriptions to GLU, DIET and PT
 
-Observation 3: Had a question about the add new diet, the user said what if she don't know the total calories of her diet? Suggestion: Add a calorie caculator, so that user can clearly know the total calories.
+Observation 3: Had a question about the add new diet, the user said what if she doesn't know the total calories of her diet? Suggestion: Add a calorie calculator, so that the user can clearly know the total calories.
 
-Observation 4: Most of the task can be done easily. suggestion: The device status list should be re-ranged, grouped by remining day and percentage, don't mix them.
+Observation 4: Most of the task can be done easily. suggestion: The device status list should be re-ranged, grouped by reminding day and percentage, don't mix them.
 
-Observation 5: Confuse about the color on the PT page, why there are deep green and light green? Are they represent the same activities? Suggestion: Add more explanation about the color on the PT page.
+Observation 5: Confuse about the colour on the PT page, why there are deep green and light green? Are they represent the same activities? Suggestion: Add more explanation about the colour on the PT page.
 
 
 
 </a></br>
-<br>  5.2 xd</br>
->  <br> Link: https://xd.adobe.com/view/e3521436-0089-4b53-823d-1b8ca2a8eb1b-b601/
->  5.3 xd 2
->  5.4 code
+<br> **5.2 xd 1.0**</br>
+> <br> Link: https://xd.adobe.com/view/e3521436-0089-4b53-823d-1b8ca2a8eb1b-b601/</br>
+
+<br>**5.3 USER TESTING1.0:**
+> <br> Task
+<br>1.check the connection status of the pump.</br>
+<br>2.Add diet after eat an apple.</br>
+<br>3.Check the Personal Trainings that you have done yesterday.</br>
+<br>4.Check how many carbohydrates you can intake today</br>
+
+<br>5.4 xd 2
+<br>5.5 code
 # 6.code description 
 # 7.future plan
 # 8. Team work and weekly log
