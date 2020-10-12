@@ -43,6 +43,10 @@ Observation 5: Confuse about the colour on the PT page, why there are deep green
 <br>2.Add diet after eat an apple.</br>
 <br>3.Check the Personal Trainings that you have done yesterday.</br>
 <br>4.Check how many carbohydrates you can intake today</br>
+<br> 78 female: Most of the tasks can be done easily, however, the “Adding” button misled her, she thought only the button on the diet page can add a new diet. For example, she thought the Add button on the device status page is used to add a new device. 
+Suggestion: make the “adding” button more navigational.</br>
+
+<br>76 Male:  Most of the tasks can be done easily. But he suggested that not use percentage to show the remaining carbohydrates, because users don’t know the total carbohydrates that they can intake, should give them a more specific number. </br>
 
 <br>5.4 xd 2
 <br>5.5 code
