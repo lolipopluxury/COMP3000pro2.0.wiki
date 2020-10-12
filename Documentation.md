@@ -58,8 +58,7 @@ she thought the Add button on the device status page is used to add a new device
 
 3.I suggest the following improvements for this tool is that not use percentage to show the remaining carbohydrates, because users don’t know the total carbohydrates that they can intake, should give them a more specific number.
  </br>
-<br>SUS result</br>
-<br>file:///Users/irene/Desktop/Screen%20Shot%202020-10-12%20at%2011.15.45%20pm.png<br>
+<br>SUS result 65.5</br>
 
 <br>5.4 xd 2
 <br>5.5 code
