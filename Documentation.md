@@ -44,10 +44,17 @@ Observation 5: Confuse about the colour on the PT page, why there are deep green
 <br>3.Check the Personal Trainings that you have done yesterday.</br>
 <br>4.Check how many carbohydrates you can intake today</br>
 
-<br> 78 female: Most of the tasks can be done easily, however, the “Adding” button misled her, she thought only the button on the diet page can add a new diet. For example, she thought the Add button on the device status page is used to add a new device. 
-Suggestion: make the “adding” button more navigational.</br>
+<br> 78 female: Most of the tasks can be done easily, however, the “Adding” button misled her, she thought only the button on the diet page can add a new diet. 
+1. The best features of this tool were to check the personal Training. 
+2. The worst features of this tool was the "adding"
+she thought the Add button on the device status page is used to add a new device rather than add new diet and personal training. 
+3. I suggest the following improvements for this tool is that make the “adding” button more navigational.</br>
 
-<br>76 Male:  Most of the tasks can be done easily. But he suggested that not use percentage to show the remaining carbohydrates, because users don’t know the total carbohydrates that they can intake, should give them a more specific number. </br>
+<br>76 Male:  Most of the tasks can be done easily, but the remaining intake percentage of carbohydrates make him feel inconvenient. 
+1.The best features of this tool was check the status of devices. 
+2.The worst features of this tool was Check how many carbohydrates you can intake today
+3.I suggest the following improvements for this tool is that not use percentage to show the remaining carbohydrates, because users don’t know the total carbohydrates that they can intake, should give them a more specific number.
+ </br>
 
 <br>5.4 xd 2
 <br>5.5 code
