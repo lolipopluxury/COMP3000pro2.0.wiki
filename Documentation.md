@@ -11,7 +11,7 @@ Diabetes is a chronic disease. It occurs when the pancreas cannot produce enough
 
 Diabetes is the biggest challenge to the Australian health system in the 21st century. Diabetes is the fastest growing chronic disease in Australia. Compared with other chronic diseases such as heart disease and cancer, it grows faster. In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease and Kidney disease, etc. 
 
-The purpose of diabetes treatment is to control blood glucose levels (GLU) as close to normal level as possible, so that can prevent both long-term and short-term complications. The diabetes treatment is managed can be delivery of insulin through a pump, while  regularly monitoring of blood glucose levels, taking regular exercise, and following an eating plan and healthy diet. 
+The purpose of diabetes treatment is to control blood glucose levels (GLU) as close to normal level as possible, so that can prevent both long-term and short-term complications. The diabetes treatment is managed by deliver insulin through a pump, while regularly monitoring of blood glucose levels, taking regular exercise, and following an eating plan and healthy diet. 
 </br>
 
 
