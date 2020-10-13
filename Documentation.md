@@ -1,5 +1,12 @@
 # 1.Overview
 # 2. Background 
+<br> 
+SMART is a standards-based health technology platform, composed of source tools, publicly accessible libraries, and open standards, allowing innovators to create applications that can run safely in the healthcare system. The SMART technology is significant to Australian healthcare system as it is highly secure and can provide seamless user experience when run across any healthcare system (Pais, Parry & Huang, 2017).
+
+FHIR is used for resources expansion and adaptation, and no matter how the system is developed, any system can interpret it.  FHIR stands for "Fast Healthcare Interoperability Resource". HL7 developed FHIR as a standard in response to the growing use of EHR.  FHIR is an interoperability specification for the exchange of healthcare information electronically, as the healthcare industry develops, data interoperability has always become a critical issue for care providers to attract patients, improve the efficiency of clinical workflows, and achieve better medical outcomes.  The aim of using FHIR is to try to solve the increasing  problem of digitalisation in the healthcare industry and simplify patient medical records to make them easier to access, understand and discover (Levin, 2019).
+
+Therefore, SMART is related to technology of application part, and FHIR is related to data. These two concepts combined together to create a framework for building a medical application without rely on a specific supplier. SMART on FHIR has been wildly used in Australia healthcare system. The SMART Universal Health Application Platform can help integrate FHIR clinical data into one data store through an unlimited user interface. It also can help healthcare providers deploy applications faster and also help users to phase out outdated applications without losing data (Radović, 2019). </br>
+
 
 # 3. Target user 
 # 4. Prototype
