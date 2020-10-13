@@ -5,7 +5,14 @@ SMART is a standards-based health technology platform, composed of source tools,
 
 FHIR is used for resources expansion and adaptation, and no matter how the system is developed, any system can interpret it.  FHIR stands for "Fast Healthcare Interoperability Resource". HL7 developed FHIR as a standard in response to the growing use of EHR.  FHIR is an interoperability specification for the exchange of healthcare information electronically, as the healthcare industry develops, data interoperability has always become a critical issue for care providers to attract patients, improve the efficiency of clinical workflows, and achieve better medical outcomes.  The aim of using FHIR is to try to solve the increasing  problem of digitalisation in the healthcare industry and simplify patient medical records to make them easier to access, understand and discover (Levin, 2019).
 
-Therefore, SMART is related to technology of application part, and FHIR is related to data. These two concepts combined together to create a framework for building a medical application without rely on a specific supplier. SMART on FHIR has been wildly used in Australia healthcare system. The SMART Universal Health Application Platform can help integrate FHIR clinical data into one data store through an unlimited user interface. It also can help healthcare providers deploy applications faster and also help users to phase out outdated applications without losing data (Radović, 2019). </br>
+Therefore, SMART is related to technology of application part, and FHIR is related to data. These two concepts combined together to create a framework for building a medical application without rely on a specific supplier. SMART on FHIR has been wildly used in Australia healthcare system. The SMART Universal Health Application Platform can help integrate FHIR clinical data into one data store through an unlimited user interface. It also can help healthcare providers deploy applications faster and also help users to phase out outdated applications without losing data (Radović, 2019). 
+
+Diabetes is a chronic disease. It occurs when the pancreas cannot produce enough insulin to control blood sugar levels or the body develops resistance to insulin.
+
+Diabetes is the biggest challenge to the Australian health system in the 21st century. Diabetes is the fastest growing chronic disease in Australia. Compared with other chronic diseases such as heart disease and cancer, it grows faster. In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease and Kidney disease, etc. 
+
+The purpose of diabetes treatment is to control blood glucose levels (GLU) as close to normal level as possible, so that can prevent both long-term and short-term complications. The diabetes treatment is managed can be delivery of insulin through a pump, while  regularly monitoring of blood glucose levels, taking regular exercise, and following an eating plan and healthy diet. 
+</br>
 
 
 # 3. Target user 
