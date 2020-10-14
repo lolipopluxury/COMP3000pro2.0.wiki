@@ -81,7 +81,17 @@ In addition to not finding the entrance to add functions, because I am a young m
 1. Since the training standard is a week as a unit, the training page can be directly turned into weekly
 
 1. According to Australian health instructions, there is a difference in intensity for 150 minutes a week. For example, in exercises with a heart rate greater than 80%, the calculation time can be multiplied by two.
- </br>
+
+_**Female, 52 years old, mild diabetes**_
+The abbreviations for blood sugar and personal training on the main page are not clear, which leads to a long time spent on understanding. I was very hesitant when I was looking for additional functions. I clicked on the food interface before I clicked the add icon.
+
+1. The icons of equipment and settings cannot be understood at once and can be changed to bells and the like
+
+2. You can add some explanations for each device component
+
+3. Add function can only add diet and training, you can not add the function in the device and setting interface
+
+
 <br>SUS result 65.5</br>
 
 <br>5.4 xd 2
