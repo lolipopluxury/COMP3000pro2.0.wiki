@@ -64,6 +64,7 @@ she thought the Add button on the device status page is used to add a new device
 
 3. I suggest the following improvements for this tool is that make the “adding” button more navigational.</br>
 
+
 _**76 Male**_
 Most of the tasks can be done easily, but the remaining intake percentage of carbohydrates make him feel inconvenient. 
 
@@ -72,6 +73,7 @@ Most of the tasks can be done easily, but the remaining intake percentage of car
 2. The worst features of this tool was Check how many carbohydrates you can intake today.
 
 2. I suggest the following improvements for this tool is that not use percentage to show the remaining carbohydrates, because users don’t know the total carbohydrates that they can intake, should give them a more specific number.
+
 
 _**Male, 22 years old, major in sports science**_
 In addition to not finding the entrance to add functions, because I am a young man, I have a lot of experience in using the app and it is very smooth to use.
@@ -82,6 +84,7 @@ In addition to not finding the entrance to add functions, because I am a young m
 
 1. According to Australian health instructions, there is a difference in intensity for 150 minutes a week. For example, in exercises with a heart rate greater than 80%, the calculation time can be multiplied by two.
 
+
 _**Female, 52 years old, mild diabetes**_
 The abbreviations for blood sugar and personal training on the main page are not clear, which leads to a long time spent on understanding. I was very hesitant when I was looking for additional functions. I clicked on the food interface before I clicked the add icon.
 
@@ -91,6 +94,15 @@ The abbreviations for blood sugar and personal training on the main page are not
 
 3. Add function can only add diet and training, you can not add the function in the device and setting interface
 
+
+_**Male, 25 years old**_
+Use and complete the task very smoothly
+
+1.  Add some intensity differences in the personal training section, or you can enter the heart rate when adding
+
+2.  For personal training, time is more important than calorie consumption. You can replace each indicator with time.
+
+3.  Eating records can replace the percentage of carbohydrates with the total grams of carbohydrate content in each food.
 
 <br>SUS result 65.5</br>
 
