@@ -16,6 +16,12 @@ The purpose of diabetes treatment is to control blood glucose levels (GLU) as cl
 
 
 # 3. Target user 
+<br> This app focuses on helping patients have a better diabetes treatment process. The app can monitor and record the blood glucose changes it measures, check device status, and record diet and activities. Therefore, the main users of this application will be patients with diabetes and their families, because some patients may not be able to use the application and need help from their families.
+
+In Australia, about 1.7 million people have diabetes. For every person diagnosed with diabetes, they usually need family members or caregivers to support and take care of them. This means that about 2.4 million Australians suffer from diabetes every day.
+
+Diabetes is a chronic disease that requires long-term treatment. A large number of patients spend a lot of medical resources to treat diabetes. In addition, diabetes requires patients to take medication continuously and regularly, measure blood sugar, control their diet, and exercise. When using this application, users can clearly and accurately know the changes of their GLU, control their diet to avoid the increase of GLU, record activities, and most importantly check the device status and link status. Therefore, the purpose of this application is to make the diabetes treatment process easier for patients, their families and caregivers. </br>
+
 # 4. Prototype
 > 4.1 structure and flow
   <br><a href="https://ibb.co/4fHSfdG"><img src="https://i.ibb.co/LP3gP5W/2020-09-15-16-30-35.png" alt="2020-09-15-16-30-35" border="0"></a>
