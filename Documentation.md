@@ -29,6 +29,24 @@ Diabetes is a chronic disease that requires long-term treatment. A large number 
 # 4. Prototype
 > 4.1 structure and flow
   <br><a href="https://ibb.co/4fHSfdG"><img src="https://i.ibb.co/LP3gP5W/2020-09-15-16-30-35.png" alt="2020-09-15-16-30-35" border="0"></a>
+> 4.2 Fianl prototype vision description
+
+<br> GLU Dashboard is the homepage of this application. The device can measure patient's GLU and record it, and generate a curve. This curve can save data up to 1 week and the curve representation period could filter as 24h, 48h, 72h or 1 week. At the bottom is some time period, a part of curve is red colour and a circle on it is in order to point out the real time GLU to user, and also a number on the top to give specific value, the arrow beside the number represent if the GLU increase or decrease than before. The green curve after the red curve part is the predication of future GLU. Moreover, user can see the diet and personal training intake value and time on the graph. 
+
+There is also a diet page on the dashboard. This page shows users how many carbohydrates you have intake today and how much are left. Also shows use the insulin and carbs amount. User can add new diet by click "adding" button, It has the carbs value of each food, and count as part of user intake today. At the top of this page is the insulin value sent by the pump, and the carbohydrate value will be automatically calculated based on your input intake.
+
+The last page on dashboard is PT. User can make activity list and record their daily training time. As exercise is a kind of diabetes treatment, thus, it is important to regularly do trainings and reach the required training time. This page can show user how long they have done on training per week and how long they still need to do. It also can check the training history of other date. The user can also add a new personal training by clicking the "Add" button, and the user can select the type and time of exercise they do for this training. 
+
+The device status page aggregate all devices and their status. It shows the remaining age or remaining battery of each device. If the progress bar is green, it means that the battery or device age can still be used for a long time. If is red, it means it is nearly out of power and need be charged soon.  The activity bar chart shows the connection time and status of pump and Openaps. 
+
+The "Notification" page can notify the user when the device out of power or its service life expires. </br>
+
+>4.3 prototype Iteration 
+
+
+
+
+
 # 5. Testing and feedback
 **5.1 Paper**
   <br><a href="https://ibb.co/2Wc2Pr2"><img src="https://i.ibb.co/Fm8vJ1v/157431602171375-pic-hd.jpg" alt="157431602171375-pic-hd" border="0">
