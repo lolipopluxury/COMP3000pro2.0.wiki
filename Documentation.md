@@ -29,7 +29,14 @@ Diabetes is a chronic disease that requires long-term treatment. A large number 
 # 4. Prototype
 > 4.1 structure and flow
   <br><a href="https://ibb.co/4fHSfdG"><img src="https://i.ibb.co/LP3gP5W/2020-09-15-16-30-35.png" alt="2020-09-15-16-30-35" border="0"></a>
-> 4.2 Fianl prototype vision description
+> 4.2 Iteration 
+<br> According to feedback from paper prototype testing, we made a prototype on XD and modified some small parts of design, such as  the sort order of device status list, give more information about what user should input when they adding new diet or personal training. 
+
+The second round testing used XD prototype vision 1. We iterate the prototype on XD based on user feedback. In this iteration, we changed the design of Diet and PT page. The Diet page used to use  column diagram to present diet intake and Carbohydrate. However, most of users didn't understand this diagram. Therefore, we change this part to circle diagram to clearly describe total intake, Carbohydrate on total intake, and remaining diet that they can intake today. 
+
+We also change the PT page. This page used to use 24 cube as 24 hours and different colours as different activities. However, majority of users think this is unnecessarily complex, and they even need to count "cube" to know the time. Therefore, in the XD prototype, we also use a cycle diagram to present how much exercise they have done this week and how much they still need to do. We also put activity name, intensity and time in a plan list, so that user can know more detail about their personal training.  The "Adding" button used to be in each page, however, we delete some of them and only keep it on Diet page and PUT page. Because the "Adding" is only used for add new diet and new personal training, so it could misleading users if have it on every page,  because some of users thought the "adding" button on the device status page is used to add new device.  </br>
+
+> 4.3 Fianl prototype vision description
 
 <br> GLU Dashboard is the homepage of this application. The device can measure patient's GLU and record it, and generate a curve. This curve can save data up to 1 week and the curve representation period could filter as 24h, 48h, 72h or 1 week. At the bottom is some time period, a part of curve is red colour and a circle on it is in order to point out the real time GLU to user, and also a number on the top to give specific value, the arrow beside the number represent if the GLU increase or decrease than before. The green curve after the red curve part is the predication of future GLU. Moreover, user can see the diet and personal training intake value and time on the graph. 
 
@@ -40,8 +47,6 @@ The last page on dashboard is PT. User can make activity list and record their d
 The device status page aggregate all devices and their status. It shows the remaining age or remaining battery of each device. If the progress bar is green, it means that the battery or device age can still be used for a long time. If is red, it means it is nearly out of power and need be charged soon.  The activity bar chart shows the connection time and status of pump and Openaps. 
 
 The "Notification" page can notify the user when the device out of power or its service life expires. </br>
-
->4.3 prototype Iteration 
 
 
 
