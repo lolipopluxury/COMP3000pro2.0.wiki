@@ -7,12 +7,16 @@ FHIR is used for resources expansion and adaptation, and no matter how the syste
 
 Therefore, SMART is related to technology of application part, and FHIR is related to data. These two concepts combined together to create a framework for building a medical application without rely on a specific supplier. SMART on FHIR has been wildly used in Australia healthcare system. The SMART Universal Health Application Platform can help integrate FHIR clinical data into one data store through an unlimited user interface. It also can help healthcare providers deploy applications faster and also help users to phase out outdated applications without losing data (Radović, 2019). 
 
-Diabetes is a chronic disease. It occurs when the pancreas cannot produce enough insulin to control blood sugar levels or the body develops resistance to insulin.
+Diabetes is a chronic disease. It occurs when the pancreas cannot produce enough insulin to control blood sugar levels or the body develops insulin resistance.
 
-Diabetes is the biggest challenge to the Australian health system in the 21st century. Diabetes is the fastest growing chronic disease in Australia. Compared with other chronic diseases such as heart disease and cancer, it grows faster. In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease and Kidney disease, etc. 
+Diabetes is the biggest challenge to the Australian health system in the 21st century. Diabetes is the fastest growing chronic disease in Australia. Compared with other chronic diseases such as heart disease and cancer, it grows faster. 
 
-The purpose of diabetes treatment is to control blood glucose levels (GLU) as close to normal level as possible, so that can prevent both long-term and short-term complications. The diabetes treatment is managed by deliver insulin through a pump, while regularly monitoring of blood glucose levels, taking regular exercise, and following an eating plan and healthy diet. 
-</br>
+In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease,, and Kidney disease, etc. There are two types of diabetes, Type 1 and Type2. This app will focus on Type 2 diabetes.
+
+Type 1 diabetes was formerly known as insulin-dependent diabetes or juvenile diabetes. The pancreas produces almost no insulin for patients. Various factors can cause type 1 diabetes, including genetic factors and certain viruses. Even though type 1 diabetes appears more in adolescence or childhood, it still can develop in adults. 
+There is still a cure for type 1 diabetes. The focus of treatment is to prevent complications by control blood sugar levels through insulin, lifestyle, and diet. As long as patients can control blood glucose levels (GLU) as close to the normal level as possible,  they can prevent both long-term and short-term complications. 
+
+The diabetes treatment is managed by delivery of insulin through a pump, while regularly monitoring of blood glucose levels, taking regular exercise, and following an eating plan and a healthy diet. </br>
 
 
 # 3. Stakeholder
