@@ -11,7 +11,7 @@ Diabetes is a chronic disease. It occurs when the pancreas cannot produce enough
 
 Diabetes is the biggest challenge to the Australian health system in the 21st century. Diabetes is the fastest growing chronic disease in Australia. Compared with other chronic diseases such as heart disease and cancer, it grows faster. 
 
-In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease,, and Kidney disease, etc. There are two types of diabetes, Type 1 and Type2. This app will focus on Type 2 diabetes.
+In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease,, and Kidney disease, etc. There are two types of diabetes, Type 1 and Type2. This app will focus on Type 2 diabetes. Moreover, Gestational diabetes is also a type of diabetes but usually occurs during pregnancy and usually disappears after the baby is born.
 
 Type 1 diabetes was formerly known as insulin-dependent diabetes or juvenile diabetes. The pancreas produces almost no insulin for patients. Various factors can cause type 1 diabetes, including genetic factors and certain viruses. Even though type 1 diabetes appears more in adolescence or childhood, it still can develop in adults. 
 There is still a cure for type 1 diabetes. The focus of treatment is to prevent complications by control blood sugar levels through insulin, lifestyle, and diet. As long as patients can control blood glucose levels (GLU) as close to the normal level as possible,  they can prevent both long-term and short-term complications. 
@@ -24,7 +24,7 @@ The diabetes treatment is managed by delivery of insulin through a pump, while r
 
 This app focuses on make better diabetes treatment process. The app can monitor and record the blood glucose changes it measures, check device status, and record diet and activities. 
 
-In Australia, about 1.7 million people have diabetes. For every person diagnosed with diabetes, they usually need family members or caregivers to support and take care of them. This means that about 2.4 million Australians suffer from diabetes every day. 
+Australia currently has 119,000 type 1 diabetes patients, they are accounting for 10% to 15% of all diabetes cases, and it is increasing year by year. For every person diagnosed with diabetes, they usually need family members or caregivers to support and take care of them. This means that about two hundred and thirty thousand Australians suffer from diabetes every day. 
 
 Therefore,  the main stakeholder of this application will be patients with diabetes and their families, caregivers, as well as healthcare workers, specifically doctors.
 
