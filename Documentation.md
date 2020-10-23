@@ -57,6 +57,8 @@ The "Notification" page can notify the user when the device out of power or its 
 
 
 # 5. Testing and feedback
+** Card sorting**
+<br>We conducted a card sorting test with 10 participants, we used the open card method, ask them to sort the card. This testing aims to confirm the flow and navigation of the prototype. According to their sorting result, the majority of them put "equipment connection" and "accessories age" into the "Setting" page, and aggregate "Intake", "Daily exercise", "Real-time GLU" and "Blood sugar trend" into the Main page. Then they put "Reminder setting" into the "Device" page.  Therefore, we discuss the sorting result and confirm the use of this as the flow and navigation of the prototype. </br>
 **5.1 Paper**
   <br><a href="https://ibb.co/2Wc2Pr2"><img src="https://i.ibb.co/Fm8vJ1v/157431602171375-pic-hd.jpg" alt="157431602171375-pic-hd" border="0">
 
