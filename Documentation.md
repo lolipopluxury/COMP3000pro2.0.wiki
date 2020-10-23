@@ -3,20 +3,23 @@
 <br> 
 SMART is a standards-based health technology platform, composed of source tools, publicly accessible libraries, and open standards, allowing innovators to create applications that can run safely in the healthcare system. The SMART technology is significant to Australian healthcare system as it is highly secure and can provide seamless user experience when run across any healthcare system (Pais, Parry & Huang, 2017).
 
-FHIR is used for resources expansion and adaptation, and no matter how the system is developed, any system can interpret it.  FHIR stands for "Fast Healthcare Interoperability Resource". HL7 developed FHIR as a standard in response to the growing use of EHR.  FHIR is an interoperability specification for the exchange of healthcare information electronically, as the healthcare industry develops, data interoperability has always become a critical issue for care providers to attract patients, improve the efficiency of clinical workflows, and achieve better medical outcomes.  The aim of using FHIR is to try to solve the increasing  problem of digitalisation in the healthcare industry and simplify patient medical records to make them easier to access, understand and discover (Levin, 2019).
+FHIR is used for resources expansion and adaptation, and no matter how the system is developed, any system can interpret it.  FHIR stands for "Fast Healthcare Interoperability Resource". HL7 developed FHIR as a standard in response to the growing use of EHR.  FHIR is an interoperability specification for the exchange of healthcare information electronically, as the healthcare industry develops, data interoperability has always become a critical issue for care providers to attract patients, improve the efficiency of clinical workflows, and achieve better medical outcomes.  The aim of using FHIR is to try to solve the increasing  problem of digitalisation in the healthcare industry and simplify patient medical records to make them easier to access, understand and discover (Jánki & Bilicki, 2018).
 
 Therefore, SMART is related to technology of application part, and FHIR is related to data. These two concepts combined together to create a framework for building a medical application without rely on a specific supplier. SMART on FHIR has been wildly used in Australia healthcare system. The SMART Universal Health Application Platform can help integrate FHIR clinical data into one data store through an unlimited user interface. It also can help healthcare providers deploy applications faster and also help users to phase out outdated applications without losing data (Radović, 2019). 
 
-Diabetes is a chronic disease. It occurs when the pancreas cannot produce enough insulin to control blood sugar levels or the body develops insulin resistance.
+Diabetes is a chronic disease. It occurs when the pancreas cannot produce enough insulin to control blood sugar levels or the body develops insulin resistance. Diabetes is the biggest challenge to the Australian health system in the 21st century. Diabetes is the fastest growing chronic disease in Australia. Compared with other chronic diseases such as heart disease and cancer, it grows faster (Rowlands, 2020). 
 
-Diabetes is the biggest challenge to the Australian health system in the 21st century. Diabetes is the fastest growing chronic disease in Australia. Compared with other chronic diseases such as heart disease and cancer, it grows faster. 
-
-In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease,, and Kidney disease, etc. There are two types of diabetes, Type 1 and Type2. This app will focus on Type 2 diabetes. Moreover, Gestational diabetes is also a type of diabetes but usually occurs during pregnancy and usually disappears after the baby is born.
+In Australia, about 1.7 million people have diabetes. Diabetes also could cause many complications to patients such as Blindness, Heart disease,, and Kidney disease, etc(Rowlands, 2020). There are two types of diabetes, Type 1 and Type2. This app will focus on Type 2 diabetes.
 
 Type 1 diabetes was formerly known as insulin-dependent diabetes or juvenile diabetes. The pancreas produces almost no insulin for patients. Various factors can cause type 1 diabetes, including genetic factors and certain viruses. Even though type 1 diabetes appears more in adolescence or childhood, it still can develop in adults. 
-There is still a cure for type 1 diabetes. The focus of treatment is to prevent complications by control blood sugar levels through insulin, lifestyle, and diet. As long as patients can control blood glucose levels (GLU) as close to the normal level as possible,  they can prevent both long-term and short-term complications. 
+There is still a cure for type 1 diabetes. The focus of treatment is to prevent complications by control blood sugar levels through insulin, lifestyle, and diet. As long as patients can control blood glucose levels (GLU) as close to the normal level as possible,  they can prevent both long-term and short-term complications (Mayo, 2020). 
 
-The diabetes treatment is managed by delivery of insulin through a pump, while regularly monitoring of blood glucose levels, taking regular exercise, and following an eating plan and a healthy diet. </br>
+The diabetes treatment is managed by delivery of insulin through a pump, while regularly monitoring of blood glucose levels, taking regular exercise, and following an eating plan and a healthy diet (Mayo, 2020).
+
+
+
+
+ </br>
 
 
 # 3. Stakeholder
@@ -24,11 +27,12 @@ The diabetes treatment is managed by delivery of insulin through a pump, while r
 
 This app focuses on make better diabetes treatment process. The app can monitor and record the blood glucose changes it measures, check device status, and record diet and activities. 
 
-Australia currently has 119,000 type 1 diabetes patients, they are accounting for 10% to 15% of all diabetes cases, and it is increasing year by year. For every person diagnosed with diabetes, they usually need family members or caregivers to support and take care of them. This means that about two hundred and thirty thousand Australians suffer from diabetes every day. 
+In Australia, about 1.7 million people have diabetes. For every person diagnosed with diabetes, they usually need family members or caregivers to support and take care of them. This means that about 2.4 million Australians suffer from diabetes every day(Mayo, 2020). 
 
 Therefore,  the main stakeholder of this application will be patients with diabetes and their families, caregivers, as well as healthcare workers, specifically doctors.
 
-Diabetes is a chronic disease that requires long-term treatment. A large number of patients spend a lot of medical resources to treat diabetes. In addition, diabetes requires patients to take medication continuously and regularly, measure blood sugar, control their diet, and exercise. When using this application, users can clearly and accurately know the changes of their GLU, control their diet to avoid the increase of GLU, record activities, and most importantly check the device status and link status. Therefore, the application can help patients, their families and caregivers have an easier treatment process. Also, as the application can accurately record-a long period of GLU changes, thus, it can provide complete and accurate data to healthcare workers and doctors, they can have a better analysis of these data,  easier diagnosis, and make further treatment suggestions. </br>
+Diabetes is a chronic disease that requires long-term treatment. A large number of patients spend a lot of medical resources to treat diabetes. In addition, diabetes requires patients to take medication continuously and regularly, measure blood sugar, control their diet, and exercise (Mayo, 2020). When using this application, users can clearly and accurately know the changes of their GLU, control their diet to avoid the increase of GLU, record activities, and most importantly check the device status and link status. Therefore, the application can help patients, their families and caregivers have an easier treatment process. Also, as the application can accurately record-a long period of GLU changes, thus, it can provide complete and accurate data to healthcare workers and doctors, they can have a better analysis of these data,  easier diagnosis, and make further treatment suggestions.
+</br>
 
 # 4. Prototype
 > 4.1 structure and flow
@@ -38,7 +42,7 @@ Diabetes is a chronic disease that requires long-term treatment. A large number 
 
 The second round testing used XD prototype vision 1. We iterate the prototype on XD based on user feedback. In this iteration, we changed the design of Diet and PT page. The Diet page used to use  column diagram to present diet intake and Carbohydrate. However, most of users didn't understand this diagram. Therefore, we change this part to circle diagram to clearly describe total intake, Carbohydrate on total intake, and remaining diet that they can intake today. 
 
-We also change the PT page. This page used to use 24 cube as 24 hours and different colours as different activities. However, majority of users think this is unnecessarily complex, and they even need to count "cube" to know the time. Therefore, in the XD prototype, we also use a cycle diagram to present how much exercise they have done this week and how much they still need to do. We also put activity name, intensity and time in a plan list, so that user can know more detail about their personal training.  The "Adding" button used to be in each page, however, we delete some of them and only keep it on Diet page and PUT page. Because the "Adding" is only used for add new diet and new personal training, so it could misleading users if have it on every page,  because some of users thought the "adding" button on the device status page is used to add new device.  </br>
+We also change the PT page. This page used to use 24 cube as 24 hours and different colours as different activities. However, majority of users think this is unnecessarily complex, and they even need to count "cube" to know the time. Therefore, in the XD prototype, we also use a cycle diagram to present how much exercise they have done this week and how much they still need to do. We also put activity name, intensity and time in a plan list, so that user can know more detail about their personal training.  The "Adding" button used to be in each page, however, we delete some of them and only keep it on Diet page and PUT page. Because the "Adding" is only used for add new diet and new personal training, so it could misleading users if have it on every page,  because some of users thought the "adding" button on the device status page is used to add new device. </br>
 
 > 4.3 Fianl prototype vision description
 
@@ -152,10 +156,13 @@ Use and complete the task very smoothly
 # 8. Team work and weekly log
 > In google doc
 # 9. Reference list
-<br>Dave Levin 2019 What is FHIR? https://datica.com/blog/what-is-fhir</br> 
 
-> This means that all Australians need to exercise 150-300 minutes(5h) a week
-<br>https://www1.health.gov.au/internet/main/publishing.nsf/Content/health-pubhlth-strateg-phys-act-guidelines#npa1864
+<br> Jánki, Z. R., & Bilicki, V. (2018, June). Full-stack FHIR-based MBaaS with Server-and Client-	side Caching Capable WebDAO. In THE 11TH CONFERENCE OF PHD STUDENTS IN 	COMPUTER SCIENCE (p. 170).<br> 
 
-> <br>"On average, people with diabetes should aim to get about half of their calories from carbs. That means if you normally eat about 1,800 calories a day to maintain a healthy weight, about 800 to 900 calories can come from carbs. At 4 calories per gram, that’s 200–225 carb grams a day."
-<br>https://www.cdc.gov/diabetes/managing/eat-well/diabetes-and-carbohydrates.html
+<br> Mayo, C. (2020). Type 1 diabetes - Symptoms and causes. Mayo Clinic. Retrieved 23 October 2020, from https://www.mayoclinic.org/diseases-conditions/type-1-diabetes/symptoms-causes/syc-20353011.</br> 
+
+<br> Pais, S., Parry, D., & Huang, Y. (2017, January). Suitability of fast healthcare interoperability 	resources (FHIR) for wellness data. In Proceedings of the 50th Hawaii International 	Conference on System Sciences.</br> 
+
+<br> Radović, B. (2019). Integration between electronic prescribing systems and pharmacy 	information systems using the FHIR standard (Doctoral dissertation, Univerza v 	Ljubljani, Fakulteta za elektrotehniko).</br> 
+
+<br> Rowlands, H. (2020). Diabetes | Type 1 Diabetes | Type 2 Diabetes | MedlinePlus. Medlineplus.gov. Retrieved 23 October 2020, from https://medlineplus.gov/diabetes.html.</br> 
