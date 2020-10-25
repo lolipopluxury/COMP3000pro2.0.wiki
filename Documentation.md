@@ -1,4 +1,8 @@
 # 1.Overview
+<br>Diabetes is a major global health problem and is characterized as one of the largest epidemics. It is important for patient to strictly follow the treatment. However, there is commonly difficult to record and presentation of the data of treatment progress. 
+It was found that regularly record the GLU and diet and exercise can help patient monitor and predicate the health status, so that it can benefit the health and convenience the treatment. 
+SMART on FHIR has been widely used in the Australian healthcare system.  It improves the efficiency of clinical workflows interoperability and data security, and achieve better medical outcomes.
+Therefore, the aim of this project is to build an application with SMART on FHIR to provide a useful tool for type 1 diabetes treatment. </br>
 # 2. Background 
 <br> 
 SMART is a standards-based health technology platform, composed of source tools, publicly accessible libraries, and open standards, allowing innovators to create applications that can run safely in the healthcare system. The SMART technology is significant to Australian healthcare system as it is highly secure and can provide seamless user experience when run across any healthcare system (Pais, Parry & Huang, 2017).
