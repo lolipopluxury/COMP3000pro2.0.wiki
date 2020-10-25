@@ -23,7 +23,7 @@ The diabetes treatment is managed by delivery of insulin through a pump, while r
 
 
 # 3. Stakeholder
-<br> stakeholder
+<br> 
 
 This app focuses on make better diabetes treatment process. The app can monitor and record the blood glucose changes it measures, check device status, and record diet and activities. 
 
@@ -61,13 +61,12 @@ The "Notification" page can notify the user when the device out of power or its 
 
 
 # 5. Testing and feedback
-** Card sorting**
+**5.1Card sorting**
 <br>We conducted a card sorting test with 10 participants, we used the open card method, ask them to sort the card. This testing aims to confirm the flow and navigation of the prototype. According to their sorting result, the majority of them put "equipment connection" and "accessories age" into the "Setting" page, and aggregate "Intake", "Daily exercise", "Real-time GLU" and "Blood sugar trend" into the Main page. Then they put "Reminder setting" into the "Device" page.  Therefore, we discuss the sorting result and confirm the use of this as the flow and navigation of the prototype. </br>
-**5.1 Paper**
+**5.2 Paper prototype and testing **
   <br><a href="https://ibb.co/2Wc2Pr2"><img src="https://i.ibb.co/Fm8vJ1v/157431602171375-pic-hd.jpg" alt="157431602171375-pic-hd" border="0">
 
-<br>**5.2 Paper TESTING:**
-> <br> Task
+<br> Task </br>
 <br>1.check the status of the pump battery.</br>
 <br>2.Add new diet and personal training.</br>
 <br>3.Check the PT that you have done today</br>
@@ -87,10 +86,9 @@ Observation 5: Confuse about the colour on the PT page, why there are deep green
 
 
 </a></br>
-<br> **5.2 xd 1.0**</br>
+<br> **5.3 XD prototype and USER TESTING 1.0**</br>
 > <br> Link: https://xd.adobe.com/view/e3521436-0089-4b53-823d-1b8ca2a8eb1b-b601/</br>
 
-<br>**5.3 USER TESTING1.0:**
 > <br> Task
 <br>1.check the connection status of the pump.</br>
 <br>2.Add diet after eat an apple.</br>
@@ -149,8 +147,8 @@ Use and complete the task very smoothly
 
 <br>SUS result 65.5</br>
 
-<br>5.4 xd 2
-<br>5.5 code
+<br>5.4 Real app testing 
+
 # 6.code description 
 # 7.future plan
 # 8. Team work and weekly log
